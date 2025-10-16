@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saman Shaheen — Academic Bio</title>
+  <meta name="description" content="Saman Shaheen — Lecturer and Researcher in Software Engineering. Research in code smells, defect prediction, and deep learning for SE." />
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --ink:#243447;
+      --muted:#5b6b7a;
+      --accent:#2563eb;
+      --accent-ink:#ffffff;
+      --border:#e6eaf0;
+    }
+    .header-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;  /* centers content horizontally */
+  gap: 20px;
+  flex-wrap: wrap; /* makes it responsive */
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; /* circular photo */
+  object-fit: cover;
+  border: 3px solid #fff;
+}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background:var(--bg);
+      color:var(--ink);
+      line-height:1.6;
+    }
+    header{
+      background:linear-gradient(90deg, #1f2937, #0f172a);
+      color:#fff;
+      padding:56px 20px 40px;
+      text-align:center;
+    }
+    header h1{margin:0 0 8px; font-size: clamp(28px, 4vw, 42px); letter-spacing:0.2px;}
+    header p{margin:0; opacity:0.9}
+    nav{
+      display:flex; justify-content:center; gap:18px; flex-wrap:wrap;
+      background:#111827; padding:10px 14px; position:sticky; top:0; z-index:50;
+    }
+    nav a{
+      color:#e5e7eb; text-decoration:none; font-weight:600; padding:6px 10px; border-radius:8px;
+    }
+    nav a:hover{background:#1f2937}
+    .wrap{max-width:1000px; margin:24px auto; padding:0 18px;}
+    section{background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; margin-bottom:20px;}
+    h2{margin:0 0 10px; font-size: clamp(20px, 3.2vw, 26px);}
+    .muted{color:var(--muted)}
+    ul{margin:8px 0 0; padding-left:18px;}
+    .grid{
+      display:grid; gap:16px;
+      grid-template-columns: repeat( auto-fit, minmax(260px, 1fr) );
+    }
+    .btn{
+      display:inline-block; background:var(--accent); color:var(--accent-ink);
+      padding:10px 14px; border-radius:10px; text-decoration:none; font-weight:700;
+    }
+    .btn:hover{filter:brightness(0.95)}
+    .kv{display:flex; flex-wrap:wrap; gap:10px; margin:10px 0 0}
+    .kv span{background:#eef2ff; color:#1e3a8a; padding:6px 10px; border-radius:999px; font-size:14px; border:1px solid #c7d2fe;}
+    .two-col{display:grid; grid-template-columns:1fr; gap:16px;}
+    @media (min-width:900px){ .two-col{grid-template-columns:1.2fr .8fr;} }
+    .item{padding:10px 0; border-bottom:1px dashed var(--border);}
+    .item:last-child{border-bottom:0}
+    footer{ text-align:center; color:#6b7280; padding:28px; }
+    a{color:var(--accent)}
+    .tagline{opacity:.9; font-weight:500}
+  </style>
+</head>
+<body>
+  <header>
+    <!--<h1>Saman Shaheen</h1>
+    <p class="tagline">Lecturer · Software Engineering Researcher </p>
+    <p class="muted">Haripur, Pakistan · <a style="color:#93c5fd" href="mailto:samanshaheen9@gmail.com">samanshaheen9@gmail.com</a></p>
+    <p style="margin-top:16px">
+      <a class="btn" href="Saman_Shaheen_CV.pdf" download>⬇ Download CV (PDF)</a>
+    </p>-->
+    <div class="header-wrap">
+    <!-- Profile picture -->
+    <img src="saman.jpeg" alt="Profile Picture of Saman Shaheen" class="profile-pic">
+
+    <!-- Header text -->
+    <div>
+      <h1>Saman Shaheen</h1>
+      <p class="tagline">Lecturer · Software Engineering Researcher </p>
+      <p class="muted">Haripur, Pakistan · 
+        <a style="color:#93c5fd" href="mailto:samanshaheen9@gmail.com">samanshaheen9@gmail.com</a>
+      </p>
+    </div>
+  </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#interests">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main class="wrap">
+    <section id="about" class="two-col">
+      <div>
+        <h2>About</h2>
+        <p>
+          I am a lecturer at University of Haripur and a researcher focused on
+          <strong>software quality</strong>, <strong>code smells</strong>, and <strong>deep learning for software engineering</strong>.
+          My MS thesis studied <em>cross‑project defect prediction using search‑based optimization</em>. I currently explore
+          hybrid approaches that combine repository metrics with transformer-based code embeddings to improve the
+          detection and interpretation of design and implementation smells.
+        </p>
+        <div class="kv">
+          <span>MS, Software Engineering — Riphah International University (2020)</span>
+          <span>BS, Software Engineering — FJWU (2017)</span>
+        </div>
+      </div>
+      <div>
+        <h2>Highlights</h2>
+        <ul>
+          <li>Working with CodeBERT and quality metrics for smell detection (QScored experiments).</li>
+          <li>Research interests: LLMs for SE, explainable AI, optimization in software metrics.</li>
+          <li>Teaching OOP, Data Structures, Software Engineering; supervising student projects.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="interests">
+      <h2>Research Interests</h2>
+      <div class="grid">
+        <section>
+          <ul>
+            <li>Code Smell Detection with Pretrained Transformers</li>
+            <li>Software Quality Analysis with Deep Learning</li>
+            <li>Cross‑Project Defect Prediction</li>
+            <li>LLMs in Software Engineering</li>
+            <li>Explainable AI for SE</li>
+            <li>Optimization Algorithms in Software Metrics</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <div class="item">
+        <strong>Optimal Feature Selection through Search‑Based Optimizer in Cross Project</strong> — Electronics (MDPI), 2023.
+        <div><a href="https://www.mdpi.com/2079-9292/12/3/514" target="_blank" rel="noopener">View paper</a></div>
+      </div>
+      <div class="item">
+        <strong>Evaluating Predictive Algorithms using ROC for Coronary Illness among Diabetic Patients</strong> — IJACSA, 2017.
+        <div><a href="http://thesai.org/Publications/ViewPaper?Volume=8&Issue=3&Code=IJACSA&SerialNo=33" target="_blank" rel="noopener">View paper</a></div>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ul>
+        <li>Lecturer, University of Haripur — Computer Organization, Web Engineering, Theory of Automata, Intro to Data science.</li>
+        <li>Lecturer, Abbottabad University of Science and Technology — OOP, Data Structures, Software Engineering.</li>
+        <li>Lecturer, International Islamic University (IIUI) — Software Design & Architecture, Software Quality Assurance.</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Professional Experience</h2>
+      <ul>
+        <li><strong>Software Developer</strong>, Devicon (2021–2024) — Backend for AI‑integrated apps, REST APIs, cloud deployment, modular architecture.</li>
+        <li><strong>Database Administrator</strong>, Maroof Hospital (2019) — Managed and optimized healthcare data infrastructure.</li>
+        <li><strong>Project Coordinator</strong>, NSOL (2017–2019) — Led software teams; delivery oversight.</li>
+        <li><strong>Intern</strong>, NRTC (2016) — Web UI work for TAC project using JS, jQuery, Bootstrap.</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:samanshaheen9@gmail.com">samanshaheen9@gmail.com</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/samanshaheen</a> · GitHub: <a href="#">github.com/samanshaheen</a></p>
+      <p>Location: Haripur, Pakistan</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Saman Shaheen Homepage
+  </footer>
+</body>
+</html>
